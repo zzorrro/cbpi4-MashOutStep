@@ -10,7 +10,7 @@ setup(
     name='cbpi4-MashOutStep',
     version='1.0.0',
     description='CraftBeerPi4 MashOut Step Plugin',
-    author='Sammy Brewery',
+    author='zzorrro',
     author_email='your.email@example.com',
     url='https://github.com/zzorrro/cbpi4-MashOutStep',
     include_package_data=True,
